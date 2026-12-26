@@ -1,0 +1,20 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Секреты и переменные окружения
+.env
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Локальная база данных SQLite
+*.db
+*.db-wal
+*.db-shm
